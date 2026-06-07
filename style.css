@@ -1,0 +1,15 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    padding:10px;
+    margin:10px;
+}
+
+#joke{
+    margin:20px;
+    font-size:20px;
+}
